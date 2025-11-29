@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+models/*.pkl
+models/metrics.json
+models/best_model_name.txt
+.ipynb_checkpoints/
+.DS_Store
+.env
